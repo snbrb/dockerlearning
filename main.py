@@ -1,4 +1,4 @@
-import sys
+import os
 
-print("Hello from Day 2")
-print(f"Arguments: {sys.argv}")
+print("Environment:", os.getenv("APP_ENV"))
+print("Version:", os.getenv("APP_VERSION"))
