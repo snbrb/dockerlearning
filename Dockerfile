@@ -2,12 +2,8 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-ARG APP_VERSION=1.0
+COPY data.tar.gz /copied/
 
-ENV APP_ENV=development
+ADD data.tar.gz /extracted/
 
-RUN echo "Building version: $APP_VERSION"
-
-COPY main.py .
-
-CMD ["python", "main.py"]
+CMD ["bash"]
