@@ -6,4 +6,3 @@ COPY main.py .
 
 ENTRYPOINT ["python", "main.py"]
 
-CMD ["Bilal"]
